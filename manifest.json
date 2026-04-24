@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Gostlist",
+  "version": "1.0",
+  "description": "Minimal Bookmark Manager",
+
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  }
+}

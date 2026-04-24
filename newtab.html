@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gostlist</title>
+<link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+<div id="searchBar">
+    <input type="text" id="searchInput" placeholder="Search bookmarks...">
+    <div id="resizeHandle"></div>
+</div>
+
+<button id="addBoard">+ New Board</button>
+
+<div id="boards"></div>
+
+<button id="settingsBtn">⚙</button>
+<div id="settingsMenu" class="hidden glass">
+    <button id="toggleSearch">🔍 Search</button>
+    <button id="toggleDragSearch">⇄ Drag Search</button>
+    <button id="toggleDragBoards">⇄ Drag Boards</button>
+    <button id="changeWallpaper">🖼 Wallpaper</button>
+    <button id="toggleHoverExpand">⤢ Hover Expand</button>
+</div>
+<input type="file" id="wallpaperInput" accept="image/*">
+
+<div id="modal" class="hidden">
+    <div>
+        <h3>Add Bookmark</h3>
+        <input type="text" id="urlInput" placeholder="URL (e.g. https://github.com)">
+        <input type="text" id="titleInput" placeholder="Title (optional)">
+        <div class="icon-row">
+            <img id="iconPreview" src="" alt="Icon">
+            <div class="icon-buttons">
+                <button onclick="document.getElementById('iconUpload').click()">Upload</button>
+                <button onclick="clearIcon()">Clear</button>
+            </div>
+        </div>
+        <input type="file" id="iconUpload" accept="image/*">
+        <div class="modal-actions">
+            <button id="cancelBtn">Cancel</button>
+            <button id="saveBtn">Save</button>
+        </div>
+    </div>
+</div>
+
+<script src="newtab.js"></script>
+</body>
+</html>

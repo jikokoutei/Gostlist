@@ -2,6 +2,7 @@
 
 A minimal, glassmorphic bookmark manager that replaces your newtab page.
 
+
 ## Features
 
 - **Customizable Search Bar** - Web search directly from newtab
